@@ -92,6 +92,13 @@ section {
   justify-content: center;
   transform: translateY(-50%);
 }
+.controllers .active-btn {
+  background-color: var(--color-secondary) !important;
+  transition: all 0.4s ease-in-out;
+}
+.controllers .active-btn i {
+  color: var(--color-white) !important;
+}
 .controllers .control {
   padding: 1rem;
   cursor: pointer;

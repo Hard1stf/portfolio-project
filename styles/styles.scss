@@ -90,6 +90,13 @@ section {
   // gap: 1rem;
   justify-content: center;
   transform: translateY(-50%);
+  .active-btn{
+    background-color: var(--color-secondary) !important;
+    transition: all .4s ease-in-out;
+    i{
+        color: var(--color-white) !important;
+    }
+  }
   .control {
     padding: 1rem;
     cursor: pointer;
