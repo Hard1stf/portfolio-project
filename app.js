@@ -1,4 +1,4 @@
-const section = document.querySelectorAll('.section'); // get all sections like an array.
+const sections = document.querySelectorAll('.section'); // get all sections like an array.
 const sectionBtnContainer = document.querySelector('.controllers'); // btn container.
 const sectionBtns = document.querySelectorAll('.control'); // each btns like array.
 const allSection = document.querySelector('.main-content'); // this is 'body'.
@@ -15,6 +15,33 @@ const PageTransitions = () => {
             this.className += ' active-btn';
         })
     }
+
+    allSection.addEventListener('click', e => {
+        // console.log(e.target);
+        const id = e.target.dataset.id;
+        // console.log(id);
+        if(id){
+            sectionBtns.forEach(btn => {
+                btn.classList.remove('active')
+                // if (btn.classList.contains('active-btn')) {
+                //     e.target.classList.add('active');
+                // }
+                
+                // sections.forEach(section => {
+                    //     section.classList.remove('active');
+                    // })
+                    
+                    // const element = document.getElementById(id);
+                    // element.classList.add('active');
+                })
+                e.target.classList.add('active');
+                sections.forEach(section => {
+                    section.classList.remove('active')
+                })
+                const element = document.getElementById(id);
+                element.classList.add('active');
+        }
+    })
 } 
 
 PageTransitions();
