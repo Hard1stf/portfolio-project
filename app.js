@@ -34,7 +34,7 @@ const PageTransitions = () => {
                     // const element = document.getElementById(id);
                     // element.classList.add('active');
                 })
-                e.target.classList.add('active');
+                // e.target.classList.add('active'); // This is a small style bug that apply animation on nav buttons. 
                 sections.forEach(section => {
                     section.classList.remove('active')
                 })
