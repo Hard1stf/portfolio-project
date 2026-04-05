@@ -20,6 +20,22 @@
   --br-sm-2: 14px;
 }
 
+.light-mode {
+  --color-primary: #cccccc;
+  --color-secondary: #27ae60;
+  --color-white: #191d2b;
+  --color-black: #000;
+  --color-grey0: #f8f8f8;
+  --color-grey-1: #0a4723;
+  --color-grey-2: #3a3a3a;
+  --color-grey-3: #6c7983;
+  --color-grey-4: #777777;
+  --color-grey-5: #2a2e354d;
+  --color-grey-6: #12181b;
+  --books-shadow-1: 0 3px 15px rgba(0, 0, 0, 0.3);
+  --br-sm-2: 14px;
+}
+
 body {
   background-color: var(--color-primary);
   font-family: "Poppins", sans-serif;
@@ -104,6 +120,30 @@ section {
 }
 .controllers .control i {
   font-size: 1.2rem;
+  color: var(--color-grey-2);
+  pointer-events: none;
+}
+
+.theme-btn {
+  position: fixed;
+  top: 5%;
+  right: 3%;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: var(--color-grey-4);
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.3);
+  transition: all 0.1s ease-in-out;
+}
+.theme-btn:active {
+  transform: translateY(-3px);
+}
+.theme-btn i {
+  font-size: 1.4rem;
   color: var(--color-grey-2);
   pointer-events: none;
 }
@@ -553,7 +593,8 @@ section {
 .contact-content-con .right-contact .input-control {
   margin: 1.5rem 0;
 }
-.contact-content-con .right-contact .input-control input, .contact-content-con .right-contact .input-control textarea {
+.contact-content-con .right-contact .input-control input,
+.contact-content-con .right-contact .input-control textarea {
   border-radius: 30px;
   font-weight: inherit;
   font-size: inherit;
